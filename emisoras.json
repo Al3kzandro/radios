@@ -1,37 +1,13 @@
 {
   "version": 1,
   "emisoras": [
-    {
-      "nombre": "80's Zoom",
-      "url": "https://29327.live.streamtheworld.com/SAM03AAC226_SC"
-    },
-    {
-      "nombre": "Rhema Stereo",
-      "url": "https://radio.fiberstreams.com:2000/stream/8710"
-    },
-    {
-      "nombre": "Radio Ibiza",
-      "url": "https://kisskiss.fluidstream.eu/ibiza.mp3"
-    },
-    {
-      "nombre": "LOS 40 Dance",
-      "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/LOS40_DANCE_SC"
-    },
-    {
-      "nombre": "Radio Hyrule",
-      "url": "http://listen.radiohyrule.com:8000/listen"
-    },
-    {
-      "nombre": "80s Games Radio",
-      "url": "https://streams.80s80s.de/games/mp3-192/"
-    },
-    {
-      "nombre": "Solo Piano&Guitar TuneIn",
-      "url": "https://tunein-live-b.cdnstream1.com/3605_128.mp3"
-    },
-    {
-      "nombre": "Tribu Nintendera FM",
-      "url": "https://stream.zeno.fm/g7bt7qh41xhvv"
-    }
+    {"nombre": "80's Zoom", "url": "https://29327.live.streamtheworld.com/SAM03AAC226_SC"},
+    {"nombre": "Rhema Stereo","url": "https://radio.fiberstreams.com:2000/stream/8710"},
+    {"nombre": "Radio Ibiza","url": "https://kisskiss.fluidstream.eu/ibiza.mp3"},
+    {"nombre": "LOS 40 Dance","url": "https://playerservices.streamtheworld.com/api/livestream-redirect/LOS40_DANCE_SC"},
+    {"nombre": "Radio Hyrule","url": "http://listen.radiohyrule.com:8000/listen"},
+    {"nombre": "80s Games Radio","url": "https://streams.80s80s.de/games/mp3-192/"},
+    {"nombre": "Solo Piano&Guitar TuneIn","url": "https://tunein-live-b.cdnstream1.com/3605_128.mp3"},
+    {"nombre": "Tribu Nintendera FM","url": "https://stream.zeno.fm/g7bt7qh41xhvv"}
   ]
 }

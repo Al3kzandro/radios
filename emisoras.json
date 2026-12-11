@@ -8,7 +8,7 @@
     {"nombre": "Los 40 Dance","url": "https://playerservices.streamtheworld.com/api/livestream-redirect/LOS40_DANCE_SC"},
     {"nombre": "Radio Hyrule","url": "http://listen.radiohyrule.com:8000/listen"},
     {"nombre": "80s Games Radio","url": "https://streams.80s80s.de/games/mp3-192/"},
-    {"nombre": "Solo Piano&Guitar TuneIn","url": "https://tunein-live-b.cdnstream1.com/3605_128.mp3"},
     {"nombre": "Tribu Nintendera FM","url": "https://stream.zeno.fm/g7bt7qh41xhvv"}
+    {"nombre": "Solo Piano&Guitar TuneIn","url": "https://tunein-live-b.cdnstream1.com/3605_128.mp3"},
   ]
 }

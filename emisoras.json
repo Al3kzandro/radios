@@ -11,7 +11,7 @@
     },
     {
       "nombre": "LOS 40 Dance",
-      "url": "http://27873.live.streamtheworld.com/LOS40_DANCE_SC"
+      "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/LOS40_DANCE_SC"
     },
     {
       "nombre": "Radio Hyrule",

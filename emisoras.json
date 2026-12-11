@@ -1,7 +1,7 @@
 {
   "version": 1,
   "emisoras": [
-    {"nombre": "Radio 80's Zoom", "url": "https://29327.live.streamtheworld.com/SAM03AAC226_SC"},
+    {"nombre": "80's Zoom", "url": "https://29327.live.streamtheworld.com/SAM03AAC226_SC"},
     {"nombre": "Rhema Stereo","url": "https://radio.fiberstreams.com:2000/stream/8710"},
     {"nombre": "Stereo Mass","url": "http://radio.worldkast.com:8432/stream"},
     {"nombre": "Radio Ibiza","url": "https://kisskiss.fluidstream.eu/ibiza.mp3"},

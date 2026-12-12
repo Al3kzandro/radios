@@ -1,7 +1,6 @@
 {
   "version": 1,
   "emisoras": [
-    {"nombre": "Retro LoFi","url": "http://a5.asurahosting.com:8150/radio.mp3"},
     {"nombre": "Rhema Stereo","url": "https://radio.fiberstreams.com:2000/stream/8710"},
     {"nombre": "Stereo Mass","url": "http://radio.worldkast.com:8432/stream"},
     {"nombre": "cL Inicia+ Radio","url": "http://unlimited3-cl.dps.live/iniciaradio/aac/icecast.audio"},
@@ -12,7 +11,8 @@
     {"nombre": "Marimba de Guatemala","url": "http://jm8n.net:8066/stream.mp3"},
     {"nombre": "Marimbas del Recuerdo","url": "http://jm8n.com/8196/stream.mp3"},
     {"nombre": "80's Zoom", "url": "http://29327.live.streamtheworld.com/SAM03AAC226_SC"},
-    {"nombre": "Retro FM", "url": "http://edge42.cdn.bitflip.ee:8888/RETRO_AAC"},
+    {"nombre": "Retro Radio", "url": "http://streammp3.retro-radio.dk/retro-mp3"},
+    {"nombre": "RetroFM", "url": "http://edge42.cdn.bitflip.ee:8888/RETRO_AAC"},
     {"nombre": "Dance Wave Retro!","url": "http://dancewave.online/retrodance.mp3"},
     {"nombre": "Los 40 Dance","url": "http://playerservices.streamtheworld.com/api/livestream-redirect/LOS40_DANCE_SC"},
     {"nombre": "Los 40 Classic","url": "http://playerservices.streamtheworld.com/api/livestream-redirect/LOS40_CLASSIC_SC"},

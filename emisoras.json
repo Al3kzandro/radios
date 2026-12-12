@@ -3,7 +3,7 @@
   "emisoras": [
     {"nombre": "Rhema Stereo","url": "https://radio.fiberstreams.com:2000/stream/8710"},
     {"nombre": "Stereo Mass","url": "http://radio.worldkast.com:8432/stream"},
-    {"nombre": "Inicia+ Radio","url": "https://unlimited3-cl.dps.live/iniciaradio/aac/icecast.audio"},
+    {"nombre": "cL Inicia+ Radio","url": "http://unlimited3-cl.dps.live/iniciaradio/aac/icecast.audio"},
     {"nombre": "Nuestra Marimba","url": "http://azuracastpanel.radiosvirtuales.com/listen/nuestra_marimba/stream"},
     {"nombre": "Marimba Online","url": "https://stream-283.surfernetwork.com/lzqhvdxr5rbtv"},
     {"nombre": "Cuna de la Marimba","url": "https://stream-175.surfernetwork.com/u7yaper7k5zuv"},

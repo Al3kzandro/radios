@@ -5,6 +5,7 @@
     {"nombre": "Stereo Mass","url": "http://radio.worldkast.com:8432/stream"},
     {"nombre": "Inicia Radio","url": "http://sonando-us.digitalproserver.com/iniciaradio.aac"},
     {"nombre": "Marimba de Guatemala","url": "http://jm8n.net:8066/stream.mp3"},
+    {"nombre": "Marimbas del Recuerdo","url": "https://jm8n.com/8196/stream.mp3"},
     {"nombre": "80's Zoom", "url": "http://29327.live.streamtheworld.com/SAM03AAC226_SC"},
     {"nombre": "Los 40 Dance","url": "http://playerservices.streamtheworld.com/api/livestream-redirect/LOS40_DANCE_SC"},
     {"nombre": "Los 40 Classic","url": "http://playerservices.streamtheworld.com/api/livestream-redirect/LOS40_CLASSIC_SC"},

@@ -23,11 +23,9 @@
     {"nombre": "Gamecurated Classics","url": "https://stream.laut.fm/gamecuratedclassics"},
     {"nombre": "Gamesboro Radio","url": "https://radio.gamesboro.org/listen/gamesboro_radio/radio.mp3"},
     {"nombre": "NoLife Radio","url": "http://listen.nolife-radio.com"},
-    {"nombre": "Retro Lofi Chiptune Radio","url": "https://a5.asurahosting.com:8150/radio.mp3"},
     {"nombre": "Dance Wave Retro!","url": "https://dancewave.online/retrodance.mp3"},
     {"nombre": "Radio Ibiza","url": "https://kisskiss.fluidstream.eu/ibiza.mp3"},
     {"nombre": "90S DANCE","url": "https://playerservices.streamtheworld.com/api/livestream-redirect/ACIR11_s01AAC.aac"},
-    {"nombre": "Intense Radio - We love Dance","url": "https://secure.live-streams.nl/main"},
     {"nombre": "Solo Piano&Guitar TuneIn","url": "https://tunein-live-b.cdnstream1.com/3605_128.mp3"}
   ]
 }

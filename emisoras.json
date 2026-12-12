@@ -9,6 +9,7 @@
     {"nombre": "Radio Hyrule","url": "http://listen.radiohyrule.com:8000/listen"},
     {"nombre": "80s Games Radio","url": "https://streams.80s80s.de/games/mp3-192/"},
     {"nombre": "Tribu Nintendera FM","url": "https://stream.zeno.fm/g7bt7qh41xhvv"},
+    {"nombre": "TEST","url": "https://playback.media-streaming.soundcloud.cloud/sm836Saq77hQ/aac_160k/e19be5f5-684a-42e1-9ec8-08973f6d1370/playlist.m3u8?expires=1797043628&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9wbGF5YmFjay5tZWRpYS1zdHJlYW1pbmcuc291bmRjbG91ZC5jbG91ZC9zbTgzNlNhcTc3aFEvYWFjXzE2MGsvZTE5YmU1ZjUtNjg0YS00MmUxLTllYzgtMDg5NzNmNmQxMzcwL3BsYXlsaXN0Lm0zdTg~ZXhwaXJlcz0xNzk3MDQzNjI4IiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk3MDM2NTQ4fX19XX0_&Signature=TkEzOwyc~D4WoSmTdf4O~SXfOgHX5l-CnQfNiT6qAQ0CjASp1IN3PbATQCYJvW6s-Ns-PBC0MN9w-YzNpEPMXIBh6sZS3rqwXmjk126SHrbB5FuqPyfyG2zSNTRRFLUyzYf802wSDCV05w0O4O-9UEZc8vP3LRN5jbAElop2cDFoZFq8sQU6LK35QxTYcpxY9We87TtXokCqYTuAOcJWmyiPd6LpZlic2eqX6GvmYF4PFaQyCUN1pN5XC6S~7WdtpeSlWV-QhmJgc46x6fzF9PJY~-Ab~kURpUGuzx7dAa31lUOAHrCvaTxEGx5iL90R~ySkMNroY~hna85JE2FuUA__&Key-Pair-Id=K34606QXLEIRF3"},
     {"nombre": "Solo Piano&Guitar TuneIn","url": "https://tunein-live-b.cdnstream1.com/3605_128.mp3"}
   ]
 }

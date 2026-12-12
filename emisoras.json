@@ -1,7 +1,7 @@
 {
   "version": 1,
   "emisoras": [
-    {"nombre": "Retro LoFi","url": "https://a5.asurahosting.com:8150/radio.mp3"},
+    {"nombre": "Retro LoFi","url": "http://a5.asurahosting.com:8150/radio.mp3"},
     {"nombre": "Rhema Stereo","url": "https://radio.fiberstreams.com:2000/stream/8710"},
     {"nombre": "Stereo Mass","url": "http://radio.worldkast.com:8432/stream"},
     {"nombre": "cL Inicia+ Radio","url": "http://unlimited3-cl.dps.live/iniciaradio/aac/icecast.audio"},

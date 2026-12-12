@@ -30,6 +30,7 @@
     {"nombre": "Latin Jazz","url": "http://jazz-wr09.ice.infomaniak.ch/jazz-wr09-128.mp3"},
     {"nombre": "Electro Swing Jazz","url": "http://jazz-wr04.ice.infomaniak.ch/jazz-wr04-128.mp3"},
     {"nombre": "Lounge Jazz","url": "http://jazzlounge.ice.infomaniak.ch/jazzlounge-high.mp3"},
+    {"nombre": "Afrobeats Jazz Radio","url": "https://radio.nitro-server.uk/listen/frobeatsazzadio/radio.mp3"},
     {"nombre": "Chocolate FM","url": "http://streaming5.elitecomunicacion.es:8082/live.mp3"},
     {"nombre": "90S DANCE","url": "https://playerservices.streamtheworld.com/api/livestream-redirect/ACIR11_s01AAC.aac"},
     {"nombre": "Solo Piano&Guitar TuneIn","url": "https://tunein-live-b.cdnstream1.com/3605_128.mp3"}

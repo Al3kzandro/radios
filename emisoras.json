@@ -25,6 +25,9 @@
     {"nombre": "NoLife Radio","url": "http://listen.nolife-radio.com"},
     {"nombre": "Dance Wave Retro!","url": "https://dancewave.online/retrodance.mp3"},
     {"nombre": "Radio Ibiza","url": "https://kisskiss.fluidstream.eu/ibiza.mp3"},
+    {"nombre": "Jazz Radio","url": "https://jazzradio.ice.infomaniak.ch/jazzradio-high.aac?i=84509"},
+    {"nombre": "Latin Jazz","url": "http://jazz-wr09.ice.infomaniak.ch/jazz-wr09-128.mp3"},
+    {"nombre": "Jazz Electro Swing","url": "http://jazz-wr04.ice.infomaniak.ch/jazz-wr04-128.mp3"},
     {"nombre": "Chocolate FM","url": "http://streaming5.elitecomunicacion.es:8082/live.mp3"},
     {"nombre": "90S DANCE","url": "https://playerservices.streamtheworld.com/api/livestream-redirect/ACIR11_s01AAC.aac"},
     {"nombre": "Solo Piano&Guitar TuneIn","url": "https://tunein-live-b.cdnstream1.com/3605_128.mp3"}

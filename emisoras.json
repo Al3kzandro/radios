@@ -1,7 +1,7 @@
 {
   "version": 1,
   "emisoras": [
-    {"nombre": "Rhema Stereo","url": "http://radio.fiberstreams.com:2000/stream/8710"},
+    {"nombre": "Rhema Stereo","url": "https://radio.fiberstreams.com:2000/stream/8710"},
     {"nombre": "Stereo Mass","url": "http://radio.worldkast.com:8432/stream"},
     {"nombre": "Inicia Radio","url": "http://sonando-us.digitalproserver.com/iniciaradio.aac"},
     {"nombre": "80's Zoom", "url": "http://29327.live.streamtheworld.com/SAM03AAC226_SC"},
@@ -9,7 +9,7 @@
     {"nombre": "Los 40 Classic","url": "http://playerservices.streamtheworld.com/api/livestream-redirect/LOS40_CLASSIC_SC"},
     {"nombre": "Panamericana Retro","url": "http://pe-p1-p-e-xm11-audio.cdn.mdstrm.com/live-audio-aw/6598b728d982060896866b8a"},
     {"nombre": "Retro Soul Radio","url": "http://streaming.galaxywebsolutions.com/stream/retrosoul"},
-    {"nombre": "Vinilo Retro 70s, 80s, 90s, 2000","url": "http://panel.innovatestream.pe:10924/stream"},
+    {"nombre": "Vinilo Retro 70s, 80s, 90s, 2000","url": "https://panel.innovatestream.pe:10924/stream"},
     {"nombre": "La 100 Clasicos - Disco Retro Clásicos","url": "http://27323.live.streamtheworld.com/FCLASICOS_56AAC.aac?"},
     {"nombre": "Top Retro Arena","url": "http://playerservices.streamtheworld.com/api/livestream-redirect/TOPRETROAAC.aac"},
     {"nombre": "Radio Hyrule","url": "http://listen.radiohyrule.com:8000/listen"},

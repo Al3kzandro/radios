@@ -3,6 +3,7 @@
   "emisoras": [
     {"nombre": "Rhema Stereo","url": "https://radio.fiberstreams.com:2000/stream/8710"},
     {"nombre": "Stereo Mass","url": "http://radio.worldkast.com:8432/stream"},
+    {"nombre": "Inicia Radio","url": "https://sonando-us.digitalproserver.com/iniciaradio.aac"},
     {"nombre": "80's Zoom", "url": "https://29327.live.streamtheworld.com/SAM03AAC226_SC"},
     {"nombre": "Los 40 Dance","url": "https://playerservices.streamtheworld.com/api/livestream-redirect/LOS40_DANCE_SC"},
     {"nombre": "Los 40 Classic","url": "https://playerservices.streamtheworld.com/api/livestream-redirect/LOS40_CLASSIC_SC"},

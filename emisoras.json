@@ -1,15 +1,15 @@
 {
   "version": 1,
   "emisoras": [
-    {"nombre": "80's Zoom", "url": "https://29327.live.streamtheworld.com/SAM03AAC226_SC"},
-    {"nombre": "Rhema Stereo","url": "https://radio.fiberstreams.com:2000/stream/8710"},
-    {"nombre": "Stereo Mass","url": "http://radio.worldkast.com:8432/stream"},
-    {"nombre": "Radio Ibiza","url": "https://kisskiss.fluidstream.eu/ibiza.mp3"},
-    {"nombre": "Los 40 Dance","url": "https://playerservices.streamtheworld.com/api/livestream-redirect/LOS40_DANCE_SC"},
-    {"nombre": "Radio Hyrule","url": "http://listen.radiohyrule.com:8000/listen"},
-    {"nombre": "80s Games Radio","url": "https://streams.80s80s.de/games/mp3-192/"},
-    {"nombre": "Tribu Nintendera FM","url": "https://stream.zeno.fm/g7bt7qh41xhvv"},
-    {"nombre": "Dani California","url": "https://cs1.mp3.pm/listen/72086553/VTJUSGhCZlFycUFWQUY2UFljRnE0NWhYYUVRWWNVREx0cGJ6ZFkrdHl3NHJVQWpSK0FTellzNmVPOEN0VFhGN2tzOGxsNkpMZEduUVF3V0IwYm04OFlGMDZOQXBjbVo2WDR5Sk1yOTQ0b25PVjRVWmlpWU45WmRLYjVzazR3QUQ/Red_Hot_Chilly_Peppers_-_Dani_California_(mp3.pm).mp3"},
-    {"nombre": "Solo Piano&Guitar TuneIn","url": "https://tunein-live-b.cdnstream1.com/3605_128.mp3"}
+    {"activa": true, "nombre": "80's Zoom", "url": "https://29327.live.streamtheworld.com/SAM03AAC226_SC"},
+    {"activa": true, "nombre": "Rhema Stereo","url": "https://radio.fiberstreams.com:2000/stream/8710"},
+    {"activa": true, "nombre": "Stereo Mass","url": "http://radio.worldkast.com:8432/stream"},
+    {"activa": true, "nombre": "Radio Ibiza","url": "https://kisskiss.fluidstream.eu/ibiza.mp3"},
+    {"activa": true, "nombre": "Los 40 Dance","url": "https://playerservices.streamtheworld.com/api/livestream-redirect/LOS40_DANCE_SC"},
+    {"activa": true, "nombre": "Radio Hyrule","url": "http://listen.radiohyrule.com:8000/listen"},
+    {"activa": true, "nombre": "80s Games Radio","url": "https://streams.80s80s.de/games/mp3-192/"},
+    {"activa": true, "nombre": "Tribu Nintendera FM","url": "https://stream.zeno.fm/g7bt7qh41xhvv"},
+    {"activa": true, "nombre": "Dani California","url": "https://cs1.mp3.pm/listen/72086553/VTJUSGhCZlFycUFWQUY2UFljRnE0NWhYYUVRWWNVREx0cGJ6ZFkrdHl3NHJVQWpSK0FTellzNmVPOEN0VFhGN2tzOGxsNkpMZEduUVF3V0IwYm04OFlGMDZOQXBjbVo2WDR5Sk1yOTQ0b25PVjRVWmlpWU45WmRLYjVzazR3QUQ/Red_Hot_Chilly_Peppers_-_Dani_California_(mp3.pm).mp3"},
+    {"activa": true, "nombre": "Solo Piano&Guitar TuneIn","url": "https://tunein-live-b.cdnstream1.com/3605_128.mp3"}
   ]
 }

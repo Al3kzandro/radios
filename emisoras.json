@@ -1,7 +1,8 @@
 {
   "version": 1,
   "emisoras": [
-    {"nombre": "TEST","url": "https://edge42.cdn.bitflip.ee:8888/RETRO"},
+    {"nombre": "256kbps TEST","url": "https://secure.live-streams.nl/main"},
+    {"nombre": "Retro-Ko Radio","url": "https://radio.retroko.com/listen/retroko/radio.mp3"},
     {"nombre": "Rhema Stereo","url": "https://radio.fiberstreams.com:2000/stream/8710"},
     {"nombre": "Stereo Mass","url": "http://radio.worldkast.com:8432/stream"},
     {"nombre": "cL Inicia+ Radio","url": "http://unlimited3-cl.dps.live/iniciaradio/aac/icecast.audio"},
@@ -16,6 +17,7 @@
     {"nombre": "Retro Radio", "url": "http://streammp3.retro-radio.dk/retro-mp3"},
     {"nombre": "RetroFM", "url": "http://edge42.cdn.bitflip.ee:8888/RETRO_AAC"},
     {"nombre": "Dance Wave Retro!","url": "http://dancewave.online/retrodance.mp3"},
+    {"nombre": "Dance Wave","url": "https://dancewave.online/dance.mp3"},
     {"nombre": "Los 40 Dance","url": "http://playerservices.streamtheworld.com/api/livestream-redirect/LOS40_DANCE_SC"},
     {"nombre": "Los 40 Classic","url": "http://playerservices.streamtheworld.com/api/livestream-redirect/LOS40_CLASSIC_SC"},
     {"nombre": "Panamericana Retro","url": "http://pe-p1-p-e-xm11-audio.cdn.mdstrm.com/live-audio-aw/6598b728d982060896866b8a"},
@@ -37,6 +39,7 @@
     {"nombre": "Gamesboro Radio","url": "http://radio.gamesboro.org/listen/gamesboro_radio/radio.mp3"},
     {"nombre": "NoLife Radio","url": "http://listen.nolife-radio.com"},
     {"nombre": "Radio Ibiza","url": "http://kisskiss.fluidstream.eu/ibiza.mp3"},
+    {"nombre": "Radio Armisa","url": "http://onair.armisa.it/listen/armisa/radio.mp3"},
     {"nombre": "Jazz Radio","url": "http://jazzradio.ice.infomaniak.ch/jazzradio-high.aac?i=84509"},
     {"nombre": "Latin Jazz","url": "http://jazz-wr09.ice.infomaniak.ch/jazz-wr09-128.mp3"},
     {"nombre": "Electro Swing Jazz","url": "http://jazz-wr04.ice.infomaniak.ch/jazz-wr04-128.mp3"},

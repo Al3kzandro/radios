@@ -16,6 +16,7 @@
     {"nombre": "La Retro Radio", "url": "http://audio.hostmas.com/listen/laretroradio/radio.mp3"},
     {"nombre": "Retro Radio", "url": "http://streammp3.retro-radio.dk/retro-mp3"},
     {"nombre": "RetroFM", "url": "http://edge42.cdn.bitflip.ee:8888/RETRO_AAC"},
+    {"nombre": "RetroMix", "url": "https://streamingned.com:7084/stream"},
     {"nombre": "Dance Wave Retro!","url": "http://dancewave.online/retrodance.mp3"},
     {"nombre": "Dance Wave","url": "https://dancewave.online/dance.mp3"},
     {"nombre": "Los 40 Dance","url": "http://playerservices.streamtheworld.com/api/livestream-redirect/LOS40_DANCE_SC"},

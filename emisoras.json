@@ -1,7 +1,8 @@
 {
   "version": 1,
   "emisoras": [
-    {"nombre": "256kbps TEST","url": "https://secure.live-streams.nl/main"},
+    {"nombre": "256kbps TEST","url": "http://secure.live-streams.nl/main"},
+    {"nombre": "256kbps TEST 2","url": "http://a5.asurahosting.com:8150/radio.mp3"},
     {"nombre": "01  Rhema Stereo","url": "https://radio.fiberstreams.com:2000/stream/8710"},
     {"nombre": "02  Stereo Mass","url": "http://radio.worldkast.com:8432/stream"},
     {"nombre": "03  cL Inicia+ Radio","url": "http://unlimited3-cl.dps.live/iniciaradio/aac/icecast.audio"},

@@ -61,10 +61,12 @@
     {"nombre": "58  Afrobeats Jazz Radio","url": "http://radio.nitro-server.uk/listen/frobeatsazzadio/radio.mp3"},
     {"nombre": "59  Chocolate FM","url": "http://streaming5.elitecomunicacion.es:8082/live.mp3"},
     {"nombre": "60  90S DANCE","url": "http://playerservices.streamtheworld.com/api/livestream-redirect/ACIR11_s01AAC.aac"},
-    {"nombre": "61  0n-Indie","url": "http://0n-indie.radionetz.de/0n-indie.mp3"},
-    {"nombre": "62  0n-Lounge","url": "http://0n-lounge.radionetz.de/0n-lounge.mp3"},
-    {"nombre": "63  0n-ChillOut","url": "http://0n-chillout.radionetz.de/0n-chillout.mp3"},
-    {"nombre": "64  0n-SmoothJazz","url": "https://0n-smoothjazz.radionetz.de/0n-smoothjazz.mp3"},
-    {"nombre": "65  Solo Piano&Guitar TuneIn","url": "http://tunein-live-b.cdnstream1.com/3605_128.mp3"}
+    {"nombre": "61  0n-Disco","url": "http://0n-disco.radionetz.de/0n-disco.mp3"},
+    {"nombre": "62  0n-Indie","url": "http://0n-indie.radionetz.de/0n-indie.mp3"},
+    {"nombre": "63  0n-Lounge","url": "http://0n-lounge.radionetz.de/0n-lounge.mp3"},
+    {"nombre": "64  0n-ChillOut","url": "http://0n-chillout.radionetz.de/0n-chillout.mp3"},
+    {"nombre": "65  0n-SmoothJazz","url": "http://0n-smoothjazz.radionetz.de/0n-smoothjazz.mp3"},
+    {"nombre": "66  0n-Blues","url": "http://0n-blues.radionetz.de/0n-blues.mp3"},
+    {"nombre": "67  Solo Piano&Guitar TuneIn","url": "http://tunein-live-b.cdnstream1.com/3605_128.mp3"}
   ]
 }

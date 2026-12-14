@@ -26,6 +26,7 @@
     {"nombre": "23  0n-70's","url": "http://0n-70s.radionetz.de/0n-70s.mp3"},
     {"nombre": "24  0n-90's","url": "http://0n-90s.radionetz.de/0n-90s.mp3"},
     {"nombre": "25  0n-2000's","url": "http://0n-2000s.radionetz.de/0n-2000s.mp3"},
+    {"nombre": "25  0n-ClassicRock","url": "http://0n-classicrock.radionetz.de/0n-classicrock.aac"},
     {"nombre": "26  Top Retro Arena","url": "http://playerservices.streamtheworld.com/api/livestream-redirect/TOPRETROAAC.aac"},
     {"nombre": "27  Retro-Ko Radio","url": "https://radio.retroko.com/listen/retroko/radio.mp3"},
     {"nombre": "28  Radio Hyrule","url": "http://listen.radiohyrule.com:8000/listen"},

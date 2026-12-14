@@ -24,6 +24,8 @@
     {"nombre": "21  Vinilo Retro 70s, 80s, 90s, 2000","url": "https://panel.innovatestream.pe:10924/stream"},
     {"nombre": "22  La 100 Clasicos - Disco Retro Clásicos","url": "http://27323.live.streamtheworld.com/FCLASICOS_56AAC.aac?"},
     {"nombre": "23  0n-70's","url": "http://0n-70s.radionetz.de/0n-70s.mp3"},
+    {"nombre": "23  0n-90's","url": "http://0n-90s.radionetz.de/0n-90s.mp3"},
+    {"nombre": "23  0n-2000's","url": "http://0n-2000s.radionetz.de/0n-2000s.mp3"},
     {"nombre": "24  Top Retro Arena","url": "http://playerservices.streamtheworld.com/api/livestream-redirect/TOPRETROAAC.aac"},
     {"nombre": "25  Retro-Ko Radio","url": "https://radio.retroko.com/listen/retroko/radio.mp3"},
     {"nombre": "26  Radio Hyrule","url": "http://listen.radiohyrule.com:8000/listen"},
@@ -56,6 +58,8 @@
     {"nombre": "53  Afrobeats Jazz Radio","url": "http://radio.nitro-server.uk/listen/frobeatsazzadio/radio.mp3"},
     {"nombre": "54  Chocolate FM","url": "http://streaming5.elitecomunicacion.es:8082/live.mp3"},
     {"nombre": "55  90S DANCE","url": "http://playerservices.streamtheworld.com/api/livestream-redirect/ACIR11_s01AAC.aac"},
-    {"nombre": "56  Solo Piano&Guitar TuneIn","url": "http://tunein-live-b.cdnstream1.com/3605_128.mp3"}
+    {"nombre": "56  0n-Lounge","url": "http://0n-lounge.radionetz.de/0n-lounge.mp3"},
+    {"nombre": "56  0n-ChillOut","url": "http://0n-chillout.radionetz.de/0n-chillout.aac"},
+    {"nombre": "57  Solo Piano&Guitar TuneIn","url": "http://tunein-live-b.cdnstream1.com/3605_128.mp3"}
   ]
 }

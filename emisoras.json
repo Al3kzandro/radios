@@ -27,7 +27,7 @@
     {"nombre": "La 100 Clasicos - Disco Retro Clásicos","url": "http://27323.live.streamtheworld.com/FCLASICOS_56AAC.aac?"},
     {"nombre": "Top Retro Arena","url": "http://playerservices.streamtheworld.com/api/livestream-redirect/TOPRETROAAC.aac"},
     {"nombre": "Radio Hyrule","url": "http://listen.radiohyrule.com:8000/listen"},
-    {"nombre": "RainWave","url": "http://relay.rainwave.cc/all.ogg"},
+    {"nombre": "RainWave","url": "https://relay.rainwave.cc/all.ogg"},
     {"nombre": "80s Games Radio","url": "http://streams.80s80s.de/games/mp3-192/"},
     {"nombre": "Radio Gameplay","url": "http://c22.radioboss.fm:8144/GamePlay"},
     {"nombre": "Tribu Nintendera FM","url": "http://stream.zeno.fm/g7bt7qh41xhvv"},

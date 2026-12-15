@@ -80,8 +80,9 @@
     {"nombre": "77  Relax-1A","url": "http://1a-relax.radionetz.de/1a-relax.mp3"},
     {"nombre": "78  Chillout-1A","url": "https://1a-chillout.radionetz.de/1a-chillout.mp3"},
     {"nombre": "79  Klassik Concert Live","url": "http://stream.klassikradio.de/promo2/"},
-    {"nombre": "80  1 Saint Seiya","url": "http://stream.zeno.fm/ezhkatwc7v1uv"},
-    {"nombre": "81  2 Saint Seiya","url": "http://stream.zeno.fm/m1g3855bf0hvv"},
-    {"nombre": "82  Solo Piano&Guitar TuneIn","url": "http://tunein-live-b.cdnstream1.com/3605_128.mp3"}
+    {"nombre": "80  Piano Atmospheres Klassik","url": "http://stream.klassikradio.de/pianonewclassics"},
+    {"nombre": "81  Solo Piano&Guitar TuneIn","url": "http://tunein-live-b.cdnstream1.com/3605_128.mp3"},
+    {"nombre": "82  Cinema Klassiks","url": "http://stream.klassikradio.de/filmklassiker"},
+    {"nombre": "83  2 Saint Seiya","url": "http://stream.zeno.fm/m1g3855bf0hvv"}
   ]
 }
